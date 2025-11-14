@@ -42,4 +42,31 @@ h2{
     height: 153px;
     border: 1px solid black;
     float: right;
+    margin: 5px;
+}
+
+table {
+  width: 500px;
+  margin: 0 auto;           
+  border-collapse: separate;
+  border-spacing: 6px;      
+  border: none;             
+}
+
+td, th {
+  margin: 6px;              
+  border: none;             
+}
+
+table td:first-child {
+  width: 240px;             
+}
+
+.h2-masik-oldal{
+    color: aliceblue;
+}
+
+.kiemsor{
+    background-color: crimson;
+    text-align: center;
 }
