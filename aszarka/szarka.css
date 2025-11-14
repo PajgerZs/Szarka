@@ -1,1 +1,45 @@
-body
+body{
+    background-color: aliceblue;
+    color: darkblue;
+}
+
+#cimkep{
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+hr{
+    width: 70%;
+}
+
+h2{
+    color: crimson;
+}
+
+.keptabla {
+    width: 400px;
+    margin: 0 auto;      
+    border-collapse: collapse;
+    white-space: nowrap;
+
+
+}
+
+.keptabla td {
+    border: none;        
+    padding: 5px;        
+}
+
+#elso-kep {
+    width: 230px;
+    height: 153px;
+    border: 1px solid black;
+}
+
+#masodik-kep{
+    width: 230px;
+    height: 153px;
+    border: 1px solid black;
+    float: right;
+}
